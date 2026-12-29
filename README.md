@@ -4,6 +4,14 @@ A Windows desktop application for auditing and managing the development environm
 
 The application checks whether configured tools and editor extensions are present and meet the approval rules in a JSON manifest. It also provides guided or package-manager-based remediation, smoke tests, operation history, and rollback workflows.
 
+## Download
+
+The latest release is available on GitHub.
+
+**[Download Windows EDA Environment Manager v1.0.0](https://github.com/saviplayer77/Windows-EDA-Environment-Manager/releases/tag/v1.0.0)**
+
+Download and extract the ZIP package, then launch `EDAEnvironmentManager.exe`. Keep `eda-tool-manifest.json` and the executable in the same directory.
+
 ## Overview
 
 EDA projects often depend on several tools working together. Installing the applications is only one part of preparing a usable environment: the tools must also be discoverable, use acceptable versions, and work well enough to complete basic tasks.
@@ -91,7 +99,7 @@ The project is a C# Windows Forms application. Its main responsibilities are div
 
 Vivado and Surfer use manual remediation instructions in the supplied manifest. Their installers are not downloaded or silently installed by this application.
 
-## Getting started
+## Building from Source
 
 ### 1. Clone the repository
 
